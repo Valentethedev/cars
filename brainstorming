@@ -1,0 +1,17 @@
+Aplicativo de terminal ou com front?
+Mostra a especificação do carro completa
+    endpoint getTrimSpecsUsingGet
+Modelar esqueleto de aplicação em flask
+Criar modelo para mostrar uma marca
+    marca
+        modelo
+            ano
+                trim
+Criar banco de dados para armazenar
+    ID da marca marca OK
+    ID do modelo modelo
+        Tentar relacionar marca com modelo através de chave estrangeira
+    ID da geração geração
+Criar pasta para armazenar
+    Fotos das logos das marcas
+    Fotos dos carros
